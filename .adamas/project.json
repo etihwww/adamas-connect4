@@ -1,0 +1,90 @@
+{
+    "metadata": {
+        "name": "Connect4",
+        "author": "Eva",
+        "version": "0.0.9",
+        "isPublic": true,
+        "description": "No project description.",
+        "createdAt": "2026-06-03T07:58:35.675Z",
+        "updateAt": "2026-06-05T11:36:05.801Z",
+        "previewImagePath": "projects/l71CQ5sp1PRwkBqAZ9M9wjCS5Qz1/1780474247038-c12b358d-c677-465a-bdc5-042f5e454b03.jpg"
+    },
+    "world": {
+        "worldEntrance": false,
+        "environmentIntensity": 0.5,
+        "spawnRotation": [
+            0,
+            0,
+            0
+        ],
+        "spawnPosition": [
+            0,
+            0,
+            0
+        ]
+    },
+    "scene": {
+        "entities": {
+            "__type": "Set",
+            "value": []
+        },
+        "properties": {
+            "__type": "Map",
+            "value": []
+        },
+        "transforms": {
+            "__type": "Map",
+            "value": [
+                [
+                    "00000000-0000-0000-0000-000000000000",
+                    {
+                        "componentType": "Transform",
+                        "enabled": true,
+                        "parent": "00000000-0000-0000-0000-000000000000",
+                        "children": [],
+                        "localPosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "localRotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "localScale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "isTransformSync": false
+                    }
+                ]
+            ]
+        },
+        "renderables": {
+            "__type": "Map",
+            "value": []
+        },
+        "grabbles": {
+            "__type": "Map",
+            "value": []
+        },
+        "rigidbodies": {
+            "__type": "Map",
+            "value": []
+        },
+        "lights": {
+            "__type": "Map",
+            "value": []
+        },
+        "cameras": {
+            "__type": "Map",
+            "value": []
+        },
+        "colliders": {
+            "__type": "Map",
+            "value": []
+        }
+    }
+}
