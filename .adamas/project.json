@@ -2,11 +2,11 @@
     "metadata": {
         "name": "Connect4",
         "author": "Eva",
-        "version": "0.0.9",
+        "version": "0.1.10",
         "isPublic": true,
         "description": "No project description.",
         "createdAt": "2026-06-03T07:58:35.675Z",
-        "updateAt": "2026-06-05T11:36:05.801Z",
+        "updateAt": "2026-06-13T03:11:53.166Z",
         "previewImagePath": "projects/l71CQ5sp1PRwkBqAZ9M9wjCS5Qz1/1780474247038-c12b358d-c677-465a-bdc5-042f5e454b03.jpg"
     },
     "world": {

@@ -2,7 +2,7 @@
     "name": "Connect4",
     "version": "0.0.1",
     "dependencies": {
-        "@adamasvr/sdk": "*",
+        "@adamasvr/sdk": "^0.4.4",
         "gl-matrix": "^3.4.4"
     },
     "devDependencies": {
